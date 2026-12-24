@@ -1,0 +1,1 @@
+Compares Docker Compose port mappings from environment variables and prints a unified diff stamped with UTC timestamps only.

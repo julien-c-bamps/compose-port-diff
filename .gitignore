@@ -1,0 +1,7 @@
+# local ignores - julien-c-bamps
+bin/
+*.test
+*.bak
+*.swp
+*.log
+.DS_Store
